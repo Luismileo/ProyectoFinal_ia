@@ -1,0 +1,17 @@
+{
+  "modelo": "danny2507/vn-vehicle-yolo11n",
+  "arquitectura": "YOLO11n",
+  "dominio": "detección de vehículos en tráfico (Vietnam)",
+  "clases": {
+    "0": "car",
+    "1": "motorbike",
+    "2": "bus",
+    "3": "truck"
+  },
+  "tiene_clases_gato_perro": false,
+  "licencia": "Apache-2.0",
+  "url": "https://huggingface.co/danny2507/vn-vehicle-yolo11n/resolve/main/yolo11n_vn_v2_deploy.pt",
+  "sha256": "abd6f9ca1d0c24e652b9ea5c80d1488b3a11a0d6dcb62b95e09dcfa3006542cf",
+  "bytes": 5517059,
+  "descargado_en": "2026-12-09T13:33:41+00:00"
+}

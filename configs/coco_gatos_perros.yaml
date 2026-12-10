@@ -1,0 +1,7 @@
+path: ../data/coco_gatos_perros
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: gato
+  1: perro

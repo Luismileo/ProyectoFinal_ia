@@ -1,0 +1,204 @@
+{
+  "modelo": "runs/yolo11n_vehiculos_gatos_perros/weights/best.pt",
+  "tipo": "ajustado gato/perro (base de vehículos)",
+  "split": "test",
+  "iou_umbral": 0.5,
+  "confianza": 0.25,
+  "imagenes": 349,
+  "instancias_gt_por_clase": {
+    "gato": 202,
+    "perro": 218
+  },
+  "global": {
+    "tp": 304,
+    "fp": 145,
+    "fn": 116
+  },
+  "por_clase": {
+    "gato": {
+      "tp": 177,
+      "fp": 88,
+      "fn": 25
+    },
+    "perro": {
+      "tp": 127,
+      "fp": 57,
+      "fn": 91
+    }
+  },
+  "ap50_por_clase": {
+    "gato": 0.7859,
+    "perro": 0.5308
+  },
+  "map50_custom": 0.6583,
+  "peores_imagenes": [
+    {
+      "imagen": "000000387383.jpg",
+      "score": 10,
+      "gato": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 1
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "imagen": "000000375493.jpg",
+      "score": 8,
+      "gato": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      }
+    },
+    {
+      "imagen": "000000318238.jpg",
+      "score": 7,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1
+      },
+      "perro": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "imagen": "000000246454.jpg",
+      "score": 6,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    {
+      "imagen": "000000355240.jpg",
+      "score": 6,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    {
+      "imagen": "000000562561.jpg",
+      "score": 6,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    {
+      "imagen": "000000262938.jpg",
+      "score": 6,
+      "gato": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      }
+    },
+    {
+      "imagen": "000000169076.jpg",
+      "score": 5,
+      "gato": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "imagen": "000000350054.jpg",
+      "score": 5,
+      "gato": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    {
+      "imagen": "000000061108.jpg",
+      "score": 5,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "imagen": "000000065485.jpg",
+      "score": 5,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "imagen": "000000224200.jpg",
+      "score": 5,
+      "gato": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "perro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    }
+  ]
+}

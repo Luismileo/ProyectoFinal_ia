@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/
+data/coco_gatos_perros/
+models/*/
+runs/
+*.pt
+results/predicciones/
+results/baseline_coco/
+results/baseline_vehiculos/
+results/evaluacion_test/
+results/errores/
+.ipynb_checkpoints/
+.DS_Store

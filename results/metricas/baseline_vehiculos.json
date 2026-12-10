@@ -1,0 +1,68 @@
+{
+  "modelo": "vn-vehicle-yolo11n.pt",
+  "arquitectura": "YOLO11n",
+  "dominio": "detección de vehículos en tráfico",
+  "clases_modelo": {
+    "0": "car",
+    "1": "motorbike",
+    "2": "bus",
+    "3": "truck"
+  },
+  "tiene_clases_gato_perro": false,
+  "conjunto": "test",
+  "imagenes_test": 349,
+  "conf": 0.25,
+  "iou_localizacion": 0.5,
+  "instancias_gt": {
+    "gato": 202,
+    "perro": 218
+  },
+  "detecciones_totales": 130,
+  "detecciones_por_clase": {
+    "truck": 44,
+    "bus": 7,
+    "motorbike": 34,
+    "car": 45
+  },
+  "imagenes_con_deteccion_por_clase": {
+    "truck": 43,
+    "bus": 7,
+    "motorbike": 31,
+    "car": 37
+  },
+  "imagenes_con_alguna_deteccion": 103,
+  "map50_gato_perro": 0.0,
+  "ap50_por_clase": {
+    "gato": 0.0,
+    "perro": 0.0
+  },
+  "localizacion_ignorando_clase": {
+    "gato": {
+      "instancias": 202,
+      "localizadas_ignorando_clase": 8,
+      "recall_localizacion": 0.0396
+    },
+    "perro": {
+      "instancias": 218,
+      "localizadas_ignorando_clase": 18,
+      "recall_localizacion": 0.0826
+    },
+    "global": {
+      "instancias": 420,
+      "localizadas_ignorando_clase": 26,
+      "recall_localizacion": 0.0619
+    }
+  },
+  "ejemplos_guardados": [
+    "000000067213.jpg",
+    "000000078823.jpg",
+    "000000172330.jpg",
+    "000000279278.jpg",
+    "000000463522.jpg",
+    "000000023272.jpg",
+    "000000065485.jpg",
+    "000000081766.jpg",
+    "000000139099.jpg"
+  ],
+  "nota": "El modelo base no tiene clases gato/perro: su mAP50 para esas clases es 0 por construcción. El recall de localización mide si alguna caja de vehículo cubre al animal con IoU >= 0.5, aunque la clase sea incorrecta."
+}

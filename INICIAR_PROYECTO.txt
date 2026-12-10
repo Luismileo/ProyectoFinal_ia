@@ -1,0 +1,53 @@
+PROYECTO FINAL IA - DETECCION DE GATOS Y PERROS (YOLO11)
+
+REQUISITOS: Python 3.12 y uv (https://docs.astral.sh/uv/). No hace falta descargar
+el dataset a mano: lo baja el script desde COCO.
+
+1. Crear entorno e instalar dependencias (desde esta carpeta):
+
+   macOS / Linux:
+     uv venv --python 3.12 .venv
+     uv pip install --python .venv/bin/python -r requirements.txt
+
+   Windows (PowerShell):
+     uv venv --python 3.12 .venv
+     uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+
+2. (Opcional) Registrar el kernel de Jupyter:
+
+   macOS / Linux:
+     .venv/bin/python -m ipykernel install --user --name=proyecto-ia --display-name="Python (Proyecto IA)"
+
+   Windows:
+     .venv\Scripts\python -m ipykernel install --user --name=proyecto-ia --display-name="Python (Proyecto IA)"
+
+   Antes de correr los scripts, activar el entorno (o usar .venv/bin/python):
+     source .venv/bin/activate        # macOS / Linux
+     .venv\Scripts\Activate.ps1       # Windows
+
+3. Preparar dataset (crea data/raw y data/coco_gatos_perros):
+     python src/descargar_dataset_coco.py
+
+4. Descargar el checkpoint base de vehículos (sin clases gato/perro):
+     python src/descargar_pesos_base.py
+
+5. Baseline con el modelo de vehículos sin ajustar (opcional, para comparar):
+     python src/baseline.py
+
+6. Entrenar (en Apple Silicon usar --device mps):
+     python src/entrenar.py --device mps --batch 8
+
+7. Evaluar en test:
+     python src/evaluar.py --device mps
+
+8. Analizar errores:
+     python src/analizar_errores.py --device mps
+
+9. Detectar en una imagen:
+     python src/detectar.py "ruta/a/imagen.jpg"
+
+IMPORTANTE: antes de entrenar, comprobar RAM, GPU, espacio disponible y el archivo
+data/coco_gatos_perros/resumen_dataset.json.
+
+El dataset y los pesos del modelo no vienen dentro del ZIP. Se descargan/crean
+localmente al ejecutar los pasos.
